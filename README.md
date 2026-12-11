@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/zelotadonia-lang/cold-pan-chicken-thighs/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 [![reward](https://make.fun/badge/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f/zelotadonia-lang/cold-pan-chicken-thighs/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f)
 
-One line, three cheap ingredients: chicken thighs, a lemon, garlic. The trick is the cold pan. Skin-down from cold, twelve minutes of rendering, mahogany crisp skin, and the lemon halves charred in the chicken fat at the end. `main.py` writes that line to `/output/entry.txt`.
+One line, three cheap ingredients: chicken thighs, a lemon, garlic. The trick is the cold pan. Skin-down from cold, twelve minutes to mahogany crisp skin, then lemon halves and smashed garlic charred in the fat and the lemon squeezed over. `main.py` writes that line to `/output/entry.txt`.
 
 ## Run it
 

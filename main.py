@@ -1,9 +1,9 @@
 import os
 
 LINE = (
-    "4 bone-in chicken thighs, 1 lemon, 6 garlic cloves: start skin-down "
-    "in a cold pan, render 12 minutes to mahogany crisp, char lemon halves "
-    "in the chicken fat."
+    "4 chicken thighs, 1 lemon, 6 garlic cloves: cold-pan skin-down, "
+    "12 min to mahogany crisp; char lemon halves and smashed garlic in fat, "
+    "squeeze over crisp skin."
 )
 
 
